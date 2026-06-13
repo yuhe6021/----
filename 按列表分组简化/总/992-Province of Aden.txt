@@ -1,0 +1,9 @@
+state = {
+	id = 992
+	name = "STATE_992"
+	manpower = 80516
+	state_category = rural
+	provinces = {
+		5074 13374
+	}
+}

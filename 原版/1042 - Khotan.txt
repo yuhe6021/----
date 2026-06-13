@@ -1,0 +1,9 @@
+state = {
+	id = 1042
+	name = "STATE_1042"
+	manpower = 380000
+	state_category = wasteland
+	provinces = {
+		1943 1970 4973 8112 10315 10911
+	}
+}

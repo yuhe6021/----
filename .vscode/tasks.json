@@ -1,0 +1,372 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "list unmatched",
+			"type": "shell",
+			"command": "python find_unmatched.py",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "match by name only",
+			"type": "shell",
+			"command": "python match_by_name_only.py",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "replace matched simplified",
+			"type": "shell",
+			"command": "python replace_matched_with_simplified.py",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "apply replacements in place",
+			"type": "shell",
+			"command": "python replace_matched_with_simplified.py",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "final name-match simplify",
+			"type": "shell",
+			"command": "python match_and_simplify_by_name.py",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "cleanup old helpers",
+			"type": "shell",
+			"command": "cd /d \"C:\\Users\\yuhe6\\Desktop\\隐藏地块\\亚太\" && del /f /q extract_state_info.py simplify_states.py find_unmatched.py match_and_simplify.py match_by_name_only.py replace_matched_with_simplified.py && rmdir /s /q matched_by_name_only matched_replaced matched_simplified && dir /b",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "cleanup latest only",
+			"type": "shell",
+			"command": "powershell -NoLogo -Command \"Set-Location 'C:\\Users\\yuhe6\\Desktop\\隐藏地块\\亚太'; Remove-Item -LiteralPath '.\\find_unmatched.py' -Force -ErrorAction SilentlyContinue; Remove-Item -LiteralPath '.\\match_and_simplify.py' -Force -ErrorAction SilentlyContinue; Remove-Item -LiteralPath '.\\match_by_name_only.py' -Force -ErrorAction SilentlyContinue; Remove-Item -LiteralPath '.\\replace_matched_with_simplified.py' -Force -ErrorAction SilentlyContinue; Remove-Item -LiteralPath '.\\extract_state_info.py' -Force -ErrorAction SilentlyContinue; Remove-Item -LiteralPath '.\\simplify_states.py' -Force -ErrorAction SilentlyContinue; Remove-Item -LiteralPath '.\\matched_by_name_only' -Recurse -Force -ErrorAction SilentlyContinue; Remove-Item -LiteralPath '.\\matched_replaced' -Recurse -Force -ErrorAction SilentlyContinue; Remove-Item -LiteralPath '.\\matched_simplified' -Recurse -Force -ErrorAction SilentlyContinue; Get-ChildItem -Name\"",
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "run final script",
+			"type": "shell",
+			"command": "python match_and_simplify_by_name.py",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "simplified folder check",
+			"type": "shell",
+			"command": "python match_and_copy_simplified.py",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "two-step simplify",
+			"type": "shell",
+			"command": "python match_then_simplify.py",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "re-run simplify fix",
+			"type": "shell",
+			"command": "python match_then_simplify.py",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "generate numbers list",
+			"type": "shell",
+			"command": "python -c \"import re, pathlib; root=pathlib.Path(r'C:\\Users\\yuhe6\\Desktop\\隐藏地块\\亚太\\简化版'); nums=sorted({re.match(r'^\\s*(\\d+)', p.stem).group(1) for p in root.glob('*.txt') if re.match(r'^\\s*(\\d+)', p.stem)}); path=pathlib.Path(r'C:\\Users\\yuhe6\\Desktop\\隐藏地块\\亚太\\numbers.txt'); path.write_text('\\n'.join(nums)+'\\n', encoding='utf-8'); print('count=',len(nums)); print('saved=',path)\"",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "extract numbers python",
+			"type": "shell",
+			"command": "python extract_numbers_txt.py",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "generate numeric numbers file",
+			"type": "shell",
+			"command": "python extract_numbers_txt_from_numeric.py",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "split and simplify by lists",
+			"type": "shell",
+			"command": "python split_and_simplify_by_lists.py",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Re-run simplification",
+			"type": "shell",
+			"command": "python split_and_simplify_by_lists.py",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "Check git repo",
+			"type": "shell",
+			"command": "git status --short --branch && echo '---REMOTE---' && git remote -v && echo '---LOG---' && git log --oneline -5",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "git version",
+			"type": "shell",
+			"command": "git --version",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "echo test",
+			"type": "shell",
+			"command": "echo hello",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "git full path test",
+			"type": "shell",
+			"command": "\"C:\\Program Files\\Git\\bin\\git.exe\" --version",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "git path test",
+			"type": "shell",
+			"command": "& 'C:\\Program Files\\Git\\bin\\git.exe' --version",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "find git path",
+			"type": "shell",
+			"command": "$git = Get-Command git -ErrorAction SilentlyContinue; if ($git) { $git.Source } else { 'NOT_FOUND' }",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "find git exe",
+			"type": "shell",
+			"command": "Get-ChildItem -Path C:\\ -Filter git.exe -Recurse -ErrorAction SilentlyContinue | Select-Object -First 50 FullName",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "list git cmd",
+			"type": "shell",
+			"command": "Get-ChildItem 'C:\\Program Files\\Git\\cmd' -ErrorAction SilentlyContinue | Select-Object FullName,Length",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "where git gh",
+			"type": "shell",
+			"command": "where.exe git; where.exe gh; where.exe python",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "install git via winget",
+			"type": "shell",
+			"command": "winget install --id Git.Git -e --source winget --accept-source-agreements --accept-package-agreements",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "git now available",
+			"type": "shell",
+			"command": "git --version",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "git cmd version",
+			"type": "shell",
+			"command": "& 'C:\\Program Files\\Git\\cmd\\git.exe' --version",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "git init check",
+			"type": "shell",
+			"command": "& 'C:\\Program Files\\Git\\cmd\\git.exe' -C 'C:\\Users\\yuhe6\\Desktop\\隐藏地块\\亚太' init",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "git status after init",
+			"type": "shell",
+			"command": "& 'C:\\Program Files\\Git\\cmd\\git.exe' -C 'C:\\Users\\yuhe6\\Desktop\\隐藏地块\\亚太' status --short --branch",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "check gh",
+			"type": "shell",
+			"command": "where.exe gh",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "install gh cli",
+			"type": "shell",
+			"command": "winget install --id GitHub.cli -e --source winget --accept-source-agreements --accept-package-agreements",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "where gh after install",
+			"type": "shell",
+			"command": "where.exe gh",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "locate gh cli path",
+			"type": "shell",
+			"command": "Get-ChildItem -Path 'C:\\Program Files' -Filter gh.exe -Recurse -ErrorAction SilentlyContinue | Select-Object -First 50 FullName",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "gh version",
+			"type": "shell",
+			"command": "& 'C:\\Program Files\\GitHub CLI\\gh.exe' --version",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "gh auth status",
+			"type": "shell",
+			"command": "& 'C:\\Program Files\\GitHub CLI\\gh.exe' auth status",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "git add and commit",
+			"type": "shell",
+			"command": "& 'C:\\Program Files\\Git\\cmd\\git.exe' -C 'C:\\Users\\yuhe6\\Desktop\\隐藏地块\\亚太' add .; & 'C:\\Program Files\\Git\\cmd\\git.exe' -C 'C:\\Users\\yuhe6\\Desktop\\隐藏地块\\亚太' commit -m \"chore: initialize repo and add simplified outputs\"",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "show env tokens",
+			"type": "shell",
+			"command": "Get-ChildItem Env:GH_TOKEN,Env:GITHUB_TOKEN,Env:GIT_ASKPASS,Env:SSH_AUTH_SOCK -ErrorAction SilentlyContinue | Format-Table Name,Value -AutoSize",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "verify commit and status",
+			"type": "shell",
+			"command": "& 'C:\\Program Files\\Git\\cmd\\git.exe' -C 'C:\\Users\\yuhe6\\Desktop\\隐藏地块\\亚太' status --short --branch; echo '---LOG---'; & 'C:\\Program Files\\Git\\cmd\\git.exe' -C 'C:\\Users\\yuhe6\\Desktop\\隐藏地块\\亚太' log --oneline -3",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "verify local repo state",
+			"type": "shell",
+			"command": "& 'C:\\Program Files\\Git\\cmd\\git.exe' -C 'C:\\Users\\yuhe6\\Desktop\\隐藏地块\\亚太' status --short --branch; echo '---LAST-COMMIT---'; & 'C:\\Program Files\\Git\\cmd\\git.exe' -C 'C:\\Users\\yuhe6\\Desktop\\隐藏地块\\亚太' log --oneline -1",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "final git verification",
+			"type": "shell",
+			"command": "& 'C:\\Program Files\\Git\\cmd\\git.exe' -C 'C:\\Users\\yuhe6\\Desktop\\隐藏地块\\亚太' status --short --branch; echo '---LAST-COMMIT---'; & 'C:\\Program Files\\Git\\cmd\\git.exe' -C 'C:\\Users\\yuhe6\\Desktop\\隐藏地块\\亚太' log --oneline -1",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "short verification",
+			"type": "shell",
+			"command": "& 'C:\\Program Files\\Git\\cmd\\git.exe' -C 'C:\\Users\\yuhe6\\Desktop\\隐藏地块\\亚太' rev-parse --short HEAD; echo 'STATUS:'; & 'C:\\Program Files\\Git\\cmd\\git.exe' -C 'C:\\Users\\yuhe6\\Desktop\\隐藏地块\\亚太' status --short --branch | Select-Object -First 20",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "configure git identity and commit",
+			"type": "shell",
+			"command": "& 'C:\\Program Files\\Git\\cmd\\git.exe' -C 'C:\\Users\\yuhe6\\Desktop\\隐藏地块\\亚太' config user.name 'GitHub Copilot'; & 'C:\\Program Files\\Git\\cmd\\git.exe' -C 'C:\\Users\\yuhe6\\Desktop\\隐藏地块\\亚太' config user.email 'copilot@example.com'; & 'C:\\Program Files\\Git\\cmd\\git.exe' -C 'C:\\Users\\yuhe6\\Desktop\\隐藏地块\\亚太' add CHANGELOG.md split_and_simplify_by_lists.py '亚太.txt' '南美.txt' '总.txt' '原版' '按列表分组简化'; & 'C:\\Program Files\\Git\\cmd\\git.exe' -C 'C:\\Users\\yuhe6\\Desktop\\隐藏地块\\亚太' commit -m \"chore: initialize project and add changelog\"",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "verify git commit",
+			"type": "shell",
+			"command": "& 'C:\\Program Files\\Git\\cmd\\git.exe' -C 'C:\\Users\\yuhe6\\Desktop\\隐藏地块\\亚太' status --short --branch; echo '---LOG---'; & 'C:\\Program Files\\Git\\cmd\\git.exe' -C 'C:\\Users\\yuhe6\\Desktop\\隐藏地块\\亚太' log --oneline -1",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "git status short",
+			"type": "shell",
+			"command": "& 'C:\\Program Files\\Git\\cmd\\git.exe' -C 'C:\\Users\\yuhe6\\Desktop\\隐藏地块\\亚太' status --short --branch | Select-Object -First 10; echo '---LOG---'; & 'C:\\Program Files\\Git\\cmd\\git.exe' -C 'C:\\Users\\yuhe6\\Desktop\\隐藏地块\\亚太' log --oneline -1",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "commit all files",
+			"type": "shell",
+			"command": "& 'C:\\Program Files\\Git\\cmd\\git.exe' -C 'C:\\Users\\yuhe6\\Desktop\\隐藏地块\\亚太' add .; & 'C:\\Program Files\\Git\\cmd\\git.exe' -C 'C:\\Users\\yuhe6\\Desktop\\隐藏地块\\亚太' commit -m 'chore: initialize project and add changelog'",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": []
+		}
+	]
+}

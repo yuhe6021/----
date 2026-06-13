@@ -1,0 +1,9 @@
+state = {
+	id = 751
+	name = "STATE_751"
+	manpower = 300000
+	state_category = pastoral
+	provinces = {
+		2067 7294 10726 10841
+	}
+}

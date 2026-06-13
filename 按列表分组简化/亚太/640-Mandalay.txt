@@ -1,0 +1,9 @@
+state = {
+	id = 640
+	name = "STATE_640"
+	manpower = 158241
+	state_category = town
+	provinces = {
+		1492 4585 4626 7469 7562 12404
+	}
+}
