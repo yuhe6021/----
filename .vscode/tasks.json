@@ -367,6 +367,30 @@
 			"args": [],
 			"isBackground": false,
 			"problemMatcher": []
+		},
+		{
+			"label": "short status proof",
+			"type": "shell",
+			"command": "& 'C:\\Program Files\\Git\\cmd\\git.exe' -C 'C:\\Users\\yuhe6\\Desktop\\隐藏地块\\亚太' status --short --branch; echo '###COMMIT###'; & 'C:\\Program Files\\Git\\cmd\\git.exe' -C 'C:\\Users\\yuhe6\\Desktop\\隐藏地块\\亚太' log --oneline -1",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "auth and remote check",
+			"type": "shell",
+			"command": "& 'C:\\Program Files\\Git\\cmd\\git.exe' -C 'C:\\Users\\yuhe6\\Desktop\\隐藏地块\\亚太' remote -v; echo '---GH---'; & 'C:\\Program Files\\GitHub CLI\\gh.exe' auth status",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": []
+		},
+		{
+			"label": "gh login web",
+			"type": "shell",
+			"command": "& 'C:\\Program Files\\GitHub CLI\\gh.exe' auth login --web --hostname github.com --git-protocol https",
+			"args": [],
+			"isBackground": false,
+			"problemMatcher": []
 		}
 	]
 }
